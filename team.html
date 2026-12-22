@@ -40,8 +40,7 @@
     .team-member {
       text-align: center;
     }
-    .team-member img,
-    .team-member .team-photo-placeholder {
+    .team-member img {
       width: 160px;
       height: 160px;
       border-radius: 50%;
@@ -51,7 +50,12 @@
       display: block;
       margin: 0 auto 16px;
     }
-    .team-photo-placeholder {
+    .team-member .team-photo-placeholder {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 2px solid rgba(0,229,255,0.2);
+      margin: 0 auto 16px;
       background: rgba(255,255,255,0.04);
       display: flex;
       align-items: center;
@@ -255,7 +259,7 @@
 
         <div class="team-member">
           <div class="team-photo-placeholder">
-            <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="1.5" style="transform:translateY(3px);"><circle cx="12" cy="9" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+            <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
           </div>
           <h3>Ben Reid</h3>
           <p>Registered Massage Therapist</p>
